@@ -1,0 +1,10 @@
+graph TD
+    A[dotenv.config<br/>Loads API keys from .env] --> B[initLogger<br/>Sets up Braintrust project logging]
+    B --> C[OpenAIAgentsTraceProcessor<br/>Connects Braintrust to OpenAI agents]
+    C --> D[Agent<br/>Creates GPT-4o-mini fortune teller]
+    D --> E[run<br/>Executes agent with user question]
+    E --> F[magic8BallTool.execute<br/>Picks random 8-ball response]
+    F --> G[OpenAI API Call<br/>GPT interprets 8-ball mystically]
+    G --> H[boxen<br/>Wraps output in fancy border]
+    H --> I[console.log<br/>Displays fortune to terminal]
+    I --> J[Braintrust logging<br/>Records interaction metrics]
